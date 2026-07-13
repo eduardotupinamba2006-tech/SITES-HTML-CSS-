@@ -3,59 +3,201 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cafeteria</title>
+  <title>Cafeína — Dev Coffee</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- ================= HEADER ================= -->
   <header class="header">
+    <a href="#home" class="logo">
+      <img src="assets/logo.png" alt="Logo Cafeína">
+    </a>
+
     <nav class="navbar">
-      <a href="#" class="logo">☕ Café Aroma</a>
-      <ul class="nav-links">
-        <li><a href="#inicio">Início</a></li>
-        <li><a href="#sobre">Sobre</a></li>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
+      <a href="#home">Home</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#menu">Menu</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#endereco">Endereço</a>
     </nav>
+
+    <div class="icons">
+      <a href="#" aria-label="Buscar">
+        <svg viewBox="0 0 24 24" class="ic-stroke"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </a>
+      <a href="#" aria-label="Carrinho">
+        <svg viewBox="0 0 24 24" class="ic-stroke"><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M2 3h3l2.4 12.2a1 1 0 0 0 1 .8h9.3a1 1 0 0 0 1-.8L21 7H6"/></svg>
+      </a>
+    </div>
   </header>
 
-  <section id="inicio" class="hero">
+  <!-- ================= HERO / HOME ================= -->
+  <section class="hero" id="home">
     <div class="hero-content">
-      <h1>O melhor café da cidade</h1>
-      <p>Grãos selecionados, ambiente aconchegante e um sabor que você não esquece.</p>
-      <a href="#menu" class="btn">Ver Menu</a>
+      <h1>Code com o<br>melhor café da<br>região</h1>
+      <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic vel
+         possimus nam ea, veniam, blanditiis voluptatibus beatae, illum
+         perspiciatis neque maiores eius sed unde excepturi cupiditate
+         provident molestiae numquam dolore.</p>
+      <a href="#menu" class="btn">Pegue o seu agora</a>
     </div>
   </section>
 
-  <section id="sobre" class="sobre">
-    <h2>Sobre Nós</h2>
-    <p>Somos apaixonados por café. Desde 2010 servimos as melhores bebidas
-       feitas com carinho e ingredientes de qualidade.</p>
+  <!-- ================= SOBRE ================= -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-img"></div>
+    <div class="sobre-content">
+      <h2>O que faz nosso café especial</h2>
+      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Porro
+         accusantium earum illum eius doloremque sapiente suscipit laborum
+         nulla quos. Dignissimos repellendus nihil harum? Sunt ad illum,
+         autem ullam voluptates alias.</p>
+      <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias
+         odit, nam tenetur in dolorem delectus doloremque quasi reiciendis
+         omnis error quidem necessitatibus sed fugit dignissimos!</p>
+      <a href="#menu" class="btn">Saiba mais</a>
+    </div>
   </section>
 
-  <section id="menu" class="menu">
-    <h2>Nosso Menu</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>Espresso</h3>
-        <p>Intenso e encorpado.</p>
-        <span class="preco">R$ 6,00</span>
+  <!-- ================= MENU ================= -->
+  <section class="menu" id="menu">
+    <h2 class="section-title"><span>Nosso</span> Menu</h2>
+
+    <div class="menu-grid">
+      <div class="produto">
+        <img src="assets/menu-1.png" alt="Café Coado">
+        <h3>Café Coado</h3>
+        <div class="preco">R$ 15,99 <span>R$ 20,99</span></div>
+        <a href="#" class="btn">Adicione ao carrinho</a>
       </div>
-      <div class="card">
-        <h3>Cappuccino</h3>
-        <p>Cremoso com canela.</p>
-        <span class="preco">R$ 9,00</span>
+      <div class="produto">
+        <img src="assets/menu-2.png" alt="Café Coado">
+        <h3>Café Coado</h3>
+        <div class="preco">R$ 15,99 <span>R$ 20,99</span></div>
+        <a href="#" class="btn">Adicione ao carrinho</a>
       </div>
-      <div class="card">
-        <h3>Mocha</h3>
-        <p>Café com chocolate.</p>
-        <span class="preco">R$ 11,00</span>
+      <div class="produto">
+        <img src="assets/menu-3.png" alt="Café Coado">
+        <h3>Café Coado</h3>
+        <div class="preco">R$ 13,99 <span>R$ 18,99</span></div>
+        <a href="#" class="btn">Adicione ao carrinho</a>
+      </div>
+      <div class="produto">
+        <img src="assets/menu-4.png" alt="Café Coado">
+        <h3>Café Coado</h3>
+        <div class="preco">R$ 11,99 <span>R$ 12,99</span></div>
+        <a href="#" class="btn">Adicione ao carrinho</a>
+      </div>
+      <div class="produto">
+        <img src="assets/menu-5.png" alt="Café Coado">
+        <h3>Café Coado</h3>
+        <div class="preco">R$ 8,99 <span>R$ 13,99</span></div>
+        <a href="#" class="btn">Adicione ao carrinho</a>
+      </div>
+      <div class="produto">
+        <img src="assets/menu-6.png" alt="Café Coado">
+        <h3>Café Coado</h3>
+        <div class="preco">R$ 11,20 <span>R$ 15,99</span></div>
+        <a href="#" class="btn">Adicione ao carrinho</a>
       </div>
     </div>
   </section>
 
-  <footer id="contato" class="footer">
-    <p>© 2026 Café Aroma — Rua do Café, 123 · (00) 0000-0000</p>
+  <!-- ================= AVALIAÇÕES / CLIENTES ================= -->
+  <section class="clientes" id="avaliacoes">
+    <h2 class="section-title"><span>Nossos</span> Clientes</h2>
+
+    <div class="clientes-grid">
+      <div class="cliente">
+        <img src="assets/quote-img.png" alt="Aspas" class="quote">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Provident
+           alias eos quasi qui, ullam quis aliquam quam voluptas eligendi sint
+           magni dignissimos ad. Laudantium quasi rerum, reprehenderit odit
+           nesciunt inventore.</p>
+        <img src="assets/pic-1.png" alt="João Da Silva" class="avatar">
+        <h3>João Da Silva</h3>
+        <div class="stars">
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path fill="url(#halfStar)" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+        </div>
+      </div>
+
+      <div class="cliente">
+        <img src="assets/quote-img.png" alt="Aspas" class="quote">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Provident
+           alias eos quasi qui, ullam quis aliquam quam voluptas eligendi sint
+           magni dignissimos ad. Laudantium quasi rerum, reprehenderit odit
+           nesciunt inventore.</p>
+        <img src="assets/pic-2.png" alt="Aline Mori" class="avatar">
+        <h3>Aline Mori</h3>
+        <div class="stars">
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path fill="url(#halfStar)" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+        </div>
+      </div>
+
+      <div class="cliente">
+        <img src="assets/quote-img.png" alt="Aspas" class="quote">
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Provident
+           alias eos quasi qui, ullam quis aliquam quam voluptas eligendi sint
+           magni dignissimos ad. Laudantium quasi rerum, reprehenderit odit
+           nesciunt inventore.</p>
+        <img src="assets/pic-3.png" alt="Maria Do Like" class="avatar">
+        <h3>Maria Do Like</h3>
+        <div class="stars">
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+          <svg viewBox="0 0 24 24" class="star"><path fill="url(#halfStar)" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.4 5.8 21.2l1.6-7L2 9.5l7.1-.6z"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ENDEREÇO ================= -->
+  <section class="endereco" id="endereco">
+    <h2 class="section-title"><span>Nosso</span> Endereço</h2>
+
+    <div class="mapa">
+      <iframe
+        src="https://maps.google.com/maps?q=São%20Paulo,%20Morumbi&output=embed"
+        allowfullscreen loading="lazy" title="Mapa da cafeteria"></iframe>
+    </div>
+
+    <div class="social">
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" class="ic-fill"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.25 2.2.42.6.22 1 .48 1.4.9.42.4.68.8.9 1.4.17.4.36 1 .42 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 1.8-.42 2.2-.22.6-.48 1-.9 1.4-.4.42-.8.68-1.4.9-.4.17-1 .36-2.2.42-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.25-2.2-.42-.6-.22-1-.48-1.4-.9-.42-.4-.68-.8-.9-1.4-.17-.4-.36-1-.42-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-1.8.42-2.2.22-.6.48-1 .9-1.4.4-.42.8-.68 1.4-.9.4-.17 1-.36 2.2-.42C8.4 2.2 8.8 2.2 12 2.2zm0 3.2A6.6 6.6 0 1 0 18.6 12 6.6 6.6 0 0 0 12 5.4zm0 10.9A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.8-11.2a1.55 1.55 0 1 1-1.55-1.55A1.55 1.55 0 0 1 18.8 5.1z"/></svg>
+      </a>
+      <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" class="ic-fill"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V7.9c0-.9.25-1.5 1.55-1.5H17V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.8V13h2.7v8z"/></svg>
+      </a>
+      <a href="#" aria-label="Twitter">
+        <svg viewBox="0 0 24 24" class="ic-fill"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.8-.5v.05a4.1 4.1 0 0 0 3.3 4 4.1 4.1 0 0 1-1.8.07 4.1 4.1 0 0 0 3.8 2.8A8.2 8.2 0 0 1 2 18.1a11.6 11.6 0 0 0 6.3 1.8c7.5 0 11.6-6.2 11.6-11.6v-.5c.8-.6 1.5-1.3 2.1-2z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Cafeína — Todos os direitos reservados.</p>
   </footer>
+
+  <!-- Definições SVG reutilizáveis (gradiente da meia-estrela) -->
+  <svg width="0" height="0" aria-hidden="true">
+    <defs>
+      <linearGradient id="halfStar">
+        <stop offset="50%" stop-color="#c9a24f"/>
+        <stop offset="50%" stop-color="#4a3d24"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
 </body>
 </html>

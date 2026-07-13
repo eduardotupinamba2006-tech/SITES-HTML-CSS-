@@ -1,74 +1,229 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website | Jacob Aiden</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
-  <header class="header">
-    <a href="#" class="logo">Jacob Aiden</a>
-    <nav class="nav">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <section id="home" class="home">
-    <div class="home-content">
-      <h3>Hello, It's Me</h3>
-      <h1>Jacob Aiden</h1>
-      <h3>And I'm a <span>Frontend Developer</span></h3>
-      <p>Construo sites responsivos e modernos usando HTML, CSS e JavaScript.</p>
-      <div class="social-media">
-        <a href="#">in</a>
-        <a href="#">gh</a>
-        <a href="#">tw</a>
-        <a href="#">ig</a>
-      </div>
-      <a href="#contact" class="btn">Contrate-me</a>
-    </div>
-    <div class="home-img">
-      <div class="avatar">👨‍💻</div>
-    </div>
-  </section>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <a href="#home" class="logo">Jacob<span>.</span></a>
 
-  <section id="about" class="about">
-    <div class="about-img">
-      <div class="avatar">🧑‍💻</div>
-    </div>
-    <div class="about-content">
-      <h2 class="heading">Sobre <span>Mim</span></h2>
-      <h3>Frontend Developer</h3>
-      <p>Sou apaixonado por criar interfaces limpas e funcionais.
-         Estou sempre aprendendo novas tecnologias para melhorar meu trabalho.</p>
-      <a href="#" class="btn">Leia Mais</a>
-    </div>
-  </section>
+        <!-- checkbox para o menu mobile (puro CSS) -->
+        <input type="checkbox" id="menu-toggle" hidden>
+        <label for="menu-toggle" class="menu-icon"><i class='bx bx-menu'></i></label>
 
-  <section id="services" class="services">
-    <h2 class="heading">Meus <span>Serviços</span></h2>
-    <div class="services-container">
-      <div class="services-box">
-        <h3>Web Design</h3>
-        <p>Layouts modernos e responsivos.</p>
-      </div>
-      <div class="services-box">
-        <h3>Desenvolvimento</h3>
-        <p>Código limpo e organizado.</p>
-      </div>
-      <div class="services-box">
-        <h3>SEO</h3>
-        <p>Sites otimizados para busca.</p>
-      </div>
-    </div>
-  </section>
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-  <footer id="contact" class="footer">
-    <p>© 2026 by Jacob Aiden | Todos os direitos reservados.</p>
-  </footer>
+    <!-- ================= HOME / HERO ================= -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span>Jacob Aiden</span></h1>
+            <h3 class="typing-text">Frontend Developer</h3>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Numquam,
+               temporibus aliquid. Eos cumque eum tempore, adipisci est nostrum
+               assumenda aliquid velit nam harum ad unde earum deleniti iusto
+               numquam asperiores.</p>
+
+            <div class="btn-group">
+                <a href="#contact" class="btn">Hire Me</a>
+                <a href="#contact" class="btn btn-outline">Let's Talk</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class='bx bxl-github'></i></a>
+                <a href="#"><i class='bx bxl-linkedin'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <img src="assets/home.jpg" alt="Jacob Aiden">
+        </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-img">
+            <img src="assets/about.jpg" alt="Sobre">
+            <span class="circle-spin"></span>
+        </div>
+
+        <div class="about-content">
+            <h3>Frontend Developer!</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque
+               quae est, animi aspernatur minus odio asperiores, harum magnam
+               blanditiis voluptatum sequi! Dolorum eaque odit eveniet cum,
+               voluptatem reiciendis adipisci eos, ipsum delectus soluta, nobis
+               perspiciatis qui. Quaerat, natus eius illum velit, excepturi.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <!-- ================= JOURNEY (Education / Experience) ================= -->
+    <section class="journey" id="education">
+        <h2 class="heading">My <span>Journey</span></h2>
+
+        <div class="journey-row">
+            <!-- Education -->
+            <div class="journey-column">
+                <h3 class="title">Education</h3>
+                <div class="journey-box">
+                    <div class="journey-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2017 - 2018</div>
+                            <h4>Master Degree - University</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                               Minus temporibus dolor laboriosam possimus quisquam nemo
+                               ullam quis reiciendis soluta architecto?</p>
+                        </div>
+                    </div>
+                    <div class="journey-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2018 - 2019</div>
+                            <h4>Master Degree - University</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                               Minus temporibus dolor laboriosam possimus quisquam nemo
+                               ullam quis reiciendis soluta architecto?</p>
+                        </div>
+                    </div>
+                    <div class="journey-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2019 - 2020</div>
+                            <h4>Master Degree - University</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                               Minus temporibus dolor laboriosam possimus quisquam nemo
+                               ullam quis reiciendis soluta architecto?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience -->
+            <div class="journey-column">
+                <h3 class="title">Experience</h3>
+                <div class="journey-box">
+                    <div class="journey-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2017 - 2018</div>
+                            <h4>Web Developer - Company</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                               Minus temporibus dolor laboriosam possimus quisquam nemo
+                               ullam quis reiciendis soluta architecto?</p>
+                        </div>
+                    </div>
+                    <div class="journey-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2018 - 2019</div>
+                            <h4>Web Developer - Company</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                               Minus temporibus dolor laboriosam possimus quisquam nemo
+                               ullam quis reiciendis soluta architecto?</p>
+                        </div>
+                    </div>
+                    <div class="journey-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bxs-calendar'></i> 2019 - 2020</div>
+                            <h4>Web Developer - Company</h4>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                               Minus temporibus dolor laboriosam possimus quisquam nemo
+                               ullam quis reiciendis soluta architecto?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-row">
+            <!-- Coding -->
+            <div class="skills-column">
+                <h3 class="title">Coding Skills</h3>
+                <div class="skills-box">
+                    <div class="skill">
+                        <div class="skill-title"><span>HTML</span><span>90%</span></div>
+                        <div class="bar"><span style="width:90%"></span></div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-title"><span>CSS</span><span>80%</span></div>
+                        <div class="bar"><span style="width:80%"></span></div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-title"><span>JavaScript</span><span>65%</span></div>
+                        <div class="bar"><span style="width:65%"></span></div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-title"><span>Python</span><span>75%</span></div>
+                        <div class="bar"><span style="width:75%"></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Professional -->
+            <div class="skills-column">
+                <h3 class="title">Professional Skills</h3>
+                <div class="skills-box">
+                    <div class="skill">
+                        <div class="skill-title"><span>Web Design</span><span>95%</span></div>
+                        <div class="bar"><span style="width:95%"></span></div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-title"><span>Web Development</span><span>67%</span></div>
+                        <div class="bar"><span style="width:67%"></span></div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-title"><span>Graphic Design</span><span>85%</span></div>
+                        <div class="bar"><span style="width:85%"></span></div>
+                    </div>
+                    <div class="skill">
+                        <div class="skill-title"><span>SEO Marketing</span><span>60%</span></div>
+                        <div class="bar"><span style="width:60%"></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-row">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-row">
+                <input type="text" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea placeholder="Your Message" rows="8"></textarea>
+            <input type="submit" value="Submit" class="btn">
+        </form>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p>Copyright &copy; 2026 by Jacob Aiden | Todos os direitos reservados.</p>
+        <a href="#home" class="top"><i class='bx bx-up-arrow-alt'></i></a>
+    </footer>
+
 </body>
 </html>

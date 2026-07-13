@@ -16,5 +16,4 @@ os vídeos.
 ## Como abrir
 
 Abra o arquivo `index.html` de qualquer pasta no navegador (clique duas
-vezes ou arraste para o navegador). Dica: no VS Code, use a extensão
-**Live Server** para ver as mudanças ao vivo.
+vezes ou arraste para o navegador). 

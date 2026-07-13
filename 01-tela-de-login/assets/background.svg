@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Céu roxo -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#2b1a54"/>
+      <stop offset="40%" stop-color="#4a2a75"/>
+      <stop offset="72%" stop-color="#8a4aa0"/>
+      <stop offset="100%" stop-color="#b163ae"/>
+    </linearGradient>
+    <!-- Brilho central atrás do card -->
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%"  stop-color="#c98fd6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c98fd6" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Pinheiro reutilizável (base em y=275, topo em y=0) -->
+    <g id="tree">
+      <polygon points="0,0 35,90 -35,90"/>
+      <polygon points="0,55 55,170 -55,170"/>
+      <polygon points="0,130 76,250 -76,250"/>
+      <rect x="-12" y="250" width="24" height="30"/>
+    </g>
+  </defs>
+
+  <!-- Fundo -->
+  <rect width="1440" height="800" fill="url(#sky)"/>
+  <rect width="1440" height="800" fill="url(#glow)"/>
+
+  <!-- Estrelas -->
+  <g fill="#ffffff">
+    <circle cx="120" cy="70"  r="2.2" opacity=".9"/>
+    <circle cx="260" cy="140" r="1.6" opacity=".7"/>
+    <circle cx="330" cy="60"  r="1.8" opacity=".8"/>
+    <circle cx="470" cy="110" r="1.4" opacity=".6"/>
+    <circle cx="540" cy="40"  r="2"   opacity=".9"/>
+    <circle cx="650" cy="150" r="1.5" opacity=".7"/>
+    <circle cx="760" cy="70"  r="1.8" opacity=".8"/>
+    <circle cx="880" cy="120" r="1.4" opacity=".6"/>
+    <circle cx="980" cy="50"  r="2.1" opacity=".9"/>
+    <circle cx="1080" cy="150" r="1.6" opacity=".7"/>
+    <circle cx="1180" cy="80"  r="1.8" opacity=".8"/>
+    <circle cx="1300" cy="130" r="1.5" opacity=".7"/>
+    <circle cx="1380" cy="60"  r="2"   opacity=".9"/>
+    <circle cx="200" cy="230" r="1.4" opacity=".5"/>
+    <circle cx="420" cy="210" r="1.6" opacity=".6"/>
+    <circle cx="700" cy="250" r="1.3" opacity=".5"/>
+    <circle cx="1000" cy="230" r="1.5" opacity=".6"/>
+    <circle cx="1250" cy="220" r="1.4" opacity=".5"/>
+    <circle cx="60"  cy="180" r="1.6" opacity=".7"/>
+    <circle cx="1420" cy="200" r="1.5" opacity=".6"/>
+  </g>
+
+  <!-- Montanhas ao fundo -->
+  <path d="M0,430 L180,270 L360,420 L560,250 L760,430 L980,260 L1200,430 L1440,300 L1440,800 L0,800 Z"
+        fill="#7c4a9c" opacity="0.55"/>
+  <path d="M0,520 L220,360 L440,520 L680,330 L920,520 L1160,360 L1440,520 L1440,800 L0,800 Z"
+        fill="#5f3a86" opacity="0.7"/>
+
+  <!-- Pinheiros (do fundo para a frente) -->
+  <g fill="#3a2260">
+    <use href="#tree" transform="translate(300,470) scale(1.05)"/>
+    <use href="#tree" transform="translate(1150,470) scale(1.05)"/>
+    <use href="#tree" transform="translate(560,510) scale(0.85)"/>
+  </g>
+  <g fill="#271646">
+    <use href="#tree" transform="translate(120,430) scale(1.45)"/>
+    <use href="#tree" transform="translate(430,455) scale(1.25)"/>
+    <use href="#tree" transform="translate(900,420) scale(1.55)"/>
+    <use href="#tree" transform="translate(1240,445) scale(1.35)"/>
+    <use href="#tree" transform="translate(700,505) scale(0.95)"/>
+  </g>
+</svg>
